@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{919c9bf6-a8f5-4675-852e-7f9be811f829}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Images">
+      <UniqueIdentifier>{4be177b5-01b1-492f-9b7a-38bf5218af33}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="shaders\terrain.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\terrain.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\track.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\track.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\object.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\object.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\hud.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\sky.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\sky.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\hud.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="data\monza_track.txt" />
+    <None Include="tools\export_monza.py" />
+    <None Include="tools\export_blender_models.py" />
+    <None Include="tools\prepare_textures.py" />
+    <None Include="tools\session_report.py" />
+    <None Include="models\sc20\sc20_wheel.obj" />
+    <None Include="models\sc20\sc20_wheel.mtl" />
+    <None Include="models\f1car.obj" />
+    <None Include="models\f1tyre.obj" />
+    <None Include="SDL_OGL_Heightmap.cpp" />
+    <None Include="shaders\fragment.frag">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\vertex.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\debris.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="shaders\debris.frag">
+      <Filter>Shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Monza.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Shader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stb_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DeCasteljau.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RayTrace.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PartModel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Raycasting.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Globals.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Track.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PitLane.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Drivers.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Race.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CarRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Debris.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Hud.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Report.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Render.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Weather.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Input.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="images\height.jpg">
+      <Filter>Images</Filter>
+    </Image>
+    <Image Include="images\height_color.jpg">
+      <Filter>Images</Filter>
+    </Image>
+    <Image Include="images\monza_height.png">
+      <Filter>Images</Filter>
+    </Image>
+    <Image Include="images\monza_color.png">
+      <Filter>Images</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

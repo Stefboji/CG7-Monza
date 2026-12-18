@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+x64/
+Win32/
+Debug/
+Release/
+*.user
+*.ilk
+*.pdb
+*.obj.tlog
+*.tlog/
+*.idb
+*.ipch
+
+# NuGet packages (restored by Visual Studio from packages.config)
+packages/
+
+# nested build output folder created by VS
+CG7/CG7/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# FastF1 download cache (re-created by tools/export_monza.py, ~130 MB)
+CG7/tools/fastf1_cache/
+
+# generated at run time
+CG7/output/
+CG7/data/session/
+CG7/data/python.txt
+CG7/*.bmp

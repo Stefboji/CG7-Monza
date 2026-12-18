@@ -1,0 +1,10 @@
+DRIVER TSU Yuki_Tsunoda RB 6692FF 16 20 Retired 22
+LAPS 7
+# lap end_time position compound pit_in pit_out (s from lights out, -1 = none)
+1 95.493 14 HARD -1.000 -1.000
+2 183.031 15 HARD -1.000 -1.000
+3 269.696 15 HARD -1.000 -1.000
+4 355.894 15 HARD -1.000 -1.000
+5 448.135 19 HARD -1.000 -1.000
+6 536.608 19 HARD -1.000 -1.000
+7 636.927 19 HARD 633.180 -1.000
